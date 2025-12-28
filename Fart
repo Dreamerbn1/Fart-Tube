@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FartTube</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>FartTube</h1>
+    <p>The most useless video platform on the internet</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Fart #1</h2>
+      <button onclick="playFart()">Play</button>
+    </div>
+
+    <div class="card">
+      <h2>Fart #2</h2>
+      <button onclick="playFart()">Play</button>
+    </div>
+
+    <div class="card">
+      <h2>Fart #3</h2>
+      <button onclick="playFart()">Play</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 FartTube — This is a joke site</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
